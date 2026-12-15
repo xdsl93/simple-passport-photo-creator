@@ -16,7 +16,8 @@ A lightweight, zero-dependency Progressive Web App (PWA) to turn any photo into 
 - **📐 Customizable Photo Dimensions**: Defaults to standard European passport/ID size (**3.5 × 4.5 cm**), with full support for custom width and height.
 - **🔢 Flexible Photo Count**: Specify how many photos you want on the document (from 1 up to 200 copies, default 16).
 - **📄 Smart A4 Grid Layout**: Automatically calculates the optimal column and row layout for standard A4 paper, automatically distributing photos across multiple pages if needed.
-- **✂️ Real-Time High-Resolution Preview**: Automatically performs a centered aspect ratio crop and shows an instant canvas preview.
+- **✂️ Interactive Crop**: Starts from a centered crop at the target aspect ratio; drag the frame, resize it from the corners, or use the zoom slider, mouse wheel or keyboard to choose exactly which part of the photo is printed.
+- **🖼️ Real-Time High-Resolution Preview**: Live A4 page previews update as you crop or change dimensions.
 - **🖨️ Native Binary PDF Generator**: Generates standard PDF-1.4 documents without third-party dependencies (e.g. no heavy external PDF libraries). Directly writes JPEG streams and PDF objects.
 - **📲 Mobile Web Share & Download**: Uses the native Web Share API on supported devices (phones and tablets) to quickly share or print, falling back to instant file download.
 - **🌍 Multilingual Support (i18n)**: Available in English, Italian, and Spanish, with automatic browser language detection and language switcher.
@@ -56,7 +57,7 @@ Use an extension like **Live Server** to serve the root directory.
 2. **Configure Dimensions & Count**:
    - Set the required photo width and height in centimeters (default: `3.5 cm` × `4.5 cm`).
    - Specify the number of photos to print (default: `16`).
-3. **Review Preview**: Check the cropped preview canvas in real time.
+3. **Crop & Review**: Move or resize the crop frame (or use the zoom slider) and check the A4 preview in real time. **Reset** restores the centered crop.
 4. **Generate PDF**: Click **"Generate PDF"** (or **"Genera PDF"**) to download or share the generated A4 PDF file ready for printing.
 
 ---
